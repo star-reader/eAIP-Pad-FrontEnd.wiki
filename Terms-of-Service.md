@@ -215,8 +215,8 @@
 | **电子邮件** | jinch2287@gmail.com |
 | **应用内反馈** | 个人中心 → 设置 → 意见反馈 |
 | **GitHub仓库链接** | https://github.com/star-reader/eAIP-Pad-FrontEnd |
-| **隐私政策** | https://eaipreader.app/privacy |
-| **服务条款** | https://eaipreader.app/terms |
+| **隐私政策** | https://github.com/star-reader/eAIP-Pad-FrontEnd/wiki/Privacy-Policy |
+| **服务条款** | https://github.com/star-reader/eAIP-Pad-FrontEnd/wiki/Terms-of-Service |
 
 ---
 
